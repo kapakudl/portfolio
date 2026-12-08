@@ -1,0 +1,1 @@
+ChatGPT was used to assist with the initial website mockup, fixing carousel functionality, and troubleshooting. The project selection, design preferences, and project content were provided by the developer. Old code from previous projects has been refunctioned for this project.
