@@ -1,8 +1,9 @@
 
+
 const projects = [
     {
         title: "Riot Draft Planner",
-        tech: "Python, Machine Learning, Web Development",
+        tech: "Python, Machine Learning, Electron",
         description: "A League of Legends drafting tool that uses competitive match data to recommend champions and improve team compositions.",
         link: "",
         github: "https://github.com/kapakudl/riot-draft-planner"
@@ -11,22 +12,22 @@ const projects = [
         title: "LyricsSearch",
         tech: "HTML, CSS, JavaScript, API",
         description: "A website that allows users to search for songs and retrieve lyrics through an external API.",
-        link: "",
-        github: ""
+        link: "https://kapakudl.github.io/lyricProject/",
+        github: "https://github.com/kapakudl/lyricProject"
     },
     {
         title: "Bug Hunter",
-        tech: "HTML, CSS, JavaScript, Canvas",
+        tech: "HTML, CSS, JavaScript",
         description: "An interactive browser game featuring timed rounds, combo scoring, and different insects.",
-        link: "",
-        github: ""
+        link: "https://kapakudl.github.io/insectGame/",
+        github: "https://github.com/kapakudl/insectGame"
     },
     {
-    title: "Definitely Not Spotify™",
-    tech: "HTML, CSS, JavaScript, Audio",
-    description: "A custom music player featuring audio playback, track navigation, volume controls, and an expandable lyrics menu.",
-    link: "",
-    github: ""
+        title: "Definitely Not Spotify™",
+        tech: "HTML, CSS, JavaScript, Audio",
+        description: "A custom music player featuring audio playback, track navigation, volume controls, and an expandable lyrics menu.",
+        link: "https://kapakudl.github.io/musicPlayer/",
+        github: "https://github.com/kapakudl/musicPlayer"
     }
 ];
 
